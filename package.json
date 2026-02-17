@@ -1,0 +1,16 @@
+{
+  "name": "cf_ai_supportwise",
+  "version": "1.0.0",
+  "description": "AI-powered customer support knowledge base built on Cloudflare",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "wrangler dev --experimental-vectorize-bind-to-prod",
+    "deploy": "wrangler deploy",
+    "create-index": "wrangler vectorize create support-docs-index --dimensions=768 --metric=cosine"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20241205.0",
+    "typescript": "^5.3.0",
+    "wrangler": "^3.99.0"
+  }
+}

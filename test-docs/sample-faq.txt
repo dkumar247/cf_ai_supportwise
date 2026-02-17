@@ -1,0 +1,22 @@
+SupportWise FAQ - Acme Cloud Platform
+
+Q: How do I reset my password?
+A: To reset your password, go to Settings > Security > Reset Password. You will receive a confirmation email within 5 minutes. Click the link in the email to set a new password. Passwords must be at least 12 characters with one uppercase letter, one number, and one special character.
+
+Q: What are the pricing plans?
+A: We offer three plans: Starter ($9/month) for up to 5 users with 10GB storage, Professional ($29/month) for up to 25 users with 100GB storage and priority support, and Enterprise (custom pricing) for unlimited users with unlimited storage, dedicated account manager, and 99.99% SLA.
+
+Q: How do I contact support?
+A: You can reach our support team via email at support@acmecloud.com, through live chat available 24/7 on our website, or by phone at 1-800-ACME-HELP (Monday-Friday, 9am-6pm EST). Enterprise customers have access to a dedicated Slack channel.
+
+Q: What is the uptime SLA?
+A: Our standard SLA guarantees 99.9% uptime for Professional plans and 99.99% for Enterprise plans. Starter plans do not include an SLA. If we fail to meet the SLA, affected customers receive service credits equal to 10x the downtime duration.
+
+Q: How do I enable two-factor authentication?
+A: Go to Settings > Security > Two-Factor Authentication and click "Enable." You can choose between SMS verification, authenticator app (recommended), or hardware security key. We strongly recommend using an authenticator app like Google Authenticator or Authy for the best security.
+
+Q: Can I export my data?
+A: Yes, you can export all your data at any time. Go to Settings > Data Management > Export. You can export in CSV, JSON, or XML format. Exports for accounts with less than 1GB of data are instant. Larger exports are processed in the background and you'll receive an email when the download is ready.
+
+Q: What integrations are available?
+A: We integrate with Slack, Microsoft Teams, Jira, GitHub, GitLab, Salesforce, HubSpot, Zapier, and over 200 other tools through our API. Professional and Enterprise plans include all integrations. Starter plans include up to 3 integrations.
